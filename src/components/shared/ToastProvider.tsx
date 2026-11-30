@@ -19,7 +19,7 @@ export function ToastProvider() {
         },
         success: {
           iconTheme: {
-            primary: "oklch(0.6397 0.172 36.4421)",
+            primary: "oklch(0.72 0.17 152)",
             secondary: "var(--card)",
           },
         },
