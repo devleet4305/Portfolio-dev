@@ -28,7 +28,6 @@ export default function UserProfilePage() {
     register,
     handleSubmit,
     reset,
-    watch,
     formState: { errors, isSubmitting },
   } = useForm<ProfileFormValues>({
     resolver: zodResolver(profileFormSchema),
@@ -37,8 +36,6 @@ export default function UserProfilePage() {
       email: "",
     },
   });
-
-  const selectedImage = watch("profileImage");
 
   // Fetch current user data
   useEffect(() => {
@@ -70,18 +67,6 @@ export default function UserProfilePage() {
 
     fetchProfile();
   }, [reset, router]);
-
-  // Update avatar preview when a new file is chosen
-  useEffect(() => {
-    if (selectedImage && selectedImage.length > 0) {
-      const file = selectedImage[0];
-      const previewUrl = URL.createObjectURL(file);
-      setAvatarPreview(previewUrl);
-
-      // Clean up the object URL when components unmount
-      return () => URL.revokeObjectURL(previewUrl);
-    }
-  }, [selectedImage]);
 
   // GSAP animation
   useGSAP(
@@ -196,7 +181,15 @@ export default function UserProfilePage() {
                   accept="image/*"
                   className="hidden"
                   disabled={isSubmitting}
-                  {...register("profileImage")}
+                  {...register("profileImage", {
+                    onChange: (event: React.ChangeEvent<HTMLInputElement>) => {
+                      const file = event.target.files?.[0];
+                      if (file) {
+                        const previewUrl = URL.createObjectURL(file);
+                        setAvatarPreview(previewUrl);
+                      }
+                    },
+                  })}
                 />
               </div>
               

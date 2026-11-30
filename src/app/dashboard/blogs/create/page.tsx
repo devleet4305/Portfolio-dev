@@ -3,7 +3,7 @@
 import React, { useEffect, useRef } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useForm, Controller } from "react-hook-form";
+import { useForm, Controller, useWatch } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import * as z from "zod";
 import { ArrowLeft, Loader2 } from "lucide-react";
@@ -44,7 +44,6 @@ export default function CreateBlogPage() {
     handleSubmit,
     control,
     setValue,
-    watch,
     formState: { errors, isSubmitting, dirtyFields },
   } = useForm<BlogFormValues>({
     resolver: zodResolver(blogFormSchema),
@@ -57,7 +56,7 @@ export default function CreateBlogPage() {
     },
   });
 
-  const title = watch("title");
+  const title = useWatch({ control, name: "title" });
   const isSlugDirty = dirtyFields.slug;
 
   // Auto-generate slug from title if the slug input hasn't been manually dirtied
