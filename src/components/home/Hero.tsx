@@ -4,7 +4,7 @@ import Link from "next/link";
 import { siteConfig } from "@/config/site";
 import { GithubIcon, LinkedinIcon } from "@/components/shared/icons";
 
-const skills = ["React", "Next.js", "TypeScript", "Node.js", "MongoDB"];
+const skills = ["Linux", "Docker", "Kubernetes", "Terraform", "CI/CD"];
 
 export function Hero() {
   return (
@@ -28,8 +28,8 @@ export function Hero() {
             {siteConfig.title}
           </p>
           <p className="section-copy mt-6">
-            I turn ideas into polished, responsive web applications—from the
-            first interface to the backend.
+            I build reliable delivery workflows and modern web applications,
+            connecting development with the infrastructure that runs it.
           </p>
 
           <ul

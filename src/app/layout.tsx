@@ -29,12 +29,19 @@ export const metadata: Metadata = {
     default: `${siteConfig.name} | ${siteConfig.title}`,
     template: `%s | ${siteConfig.name}`,
   },
-  description: "Professional developer portfolio of Tahajib Munna, showcasing modern web applications, full-stack projects, technical skills, and development work.",
+  description: "DevOps Engineer and Full-Stack Developer focused on CI/CD, cloud infrastructure, containers, and reliable web applications.",
   keywords: [
     siteConfig.name,
     siteConfig.title,
     siteConfig.subtitle,
-    "Full Stack Developer",
+    "DevOps Engineer",
+    "Full-Stack Developer",
+    "Cloud Infrastructure",
+    "CI/CD",
+    "Docker",
+    "Kubernetes",
+    "Terraform",
+    "Observability",
     "Web Developer",
     "Frontend Developer",
     "Next.js Developer",
@@ -45,8 +52,8 @@ export const metadata: Metadata = {
   authors: [{ name: siteConfig.name }],
   openGraph: {
     type: "website",
-    title: `Tahajib Munna | Full-Stack Web Developer`,
-    description: "Professional developer portfolio of Tahajib Munna, showcasing modern web applications, full-stack projects, technical skills, and development work.",
+    title: `${siteConfig.name} | ${siteConfig.title}`,
+    description: "DevOps Engineer and Full-Stack Developer focused on CI/CD, cloud infrastructure, containers, and reliable web applications.",
     siteName: `${siteConfig.name} Portfolio`,
     images: [
       {
@@ -59,8 +66,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `Tahajib Munna | Full-Stack Web Developer`,
-    description: "Professional developer portfolio of Tahajib Munna, showcasing modern web applications, full-stack projects, technical skills, and development work.",
+    title: `${siteConfig.name} | ${siteConfig.title}`,
+    description: "DevOps Engineer and Full-Stack Developer focused on CI/CD, cloud infrastructure, containers, and reliable web applications.",
     images: ["/portfolio2.jpg"],
   },
 };

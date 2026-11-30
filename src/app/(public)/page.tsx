@@ -5,6 +5,7 @@ import { FeaturedProjects } from "@/components/sections/FeaturedProjects";
 import { Education } from "@/components/sections/Education";
 import { ContactSection } from "@/components/sections/ContactSection";
 import { LanguageSkills } from "@/components/sections/LanguageSkills";
+import { About } from "@/components/sections/About";
 import { ResumeSection } from "@/components/sections/ResumeSection";
 import { HomeMotion } from "@/components/home/HomeMotion";
 
@@ -14,6 +15,7 @@ export default function HomePage() {
       <Hero />
       <TechStack />
       <LanguageSkills />
+      <About />
       <FeaturedProjects />
       <Education />
       <ResumeSection />

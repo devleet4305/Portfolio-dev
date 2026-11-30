@@ -67,6 +67,7 @@ export function Navbar({ isAuthenticated }: NavbarProps) {
 
   const navLinks = [
     { label: "Home", href: "/" },
+    { label: "About", href: "/#about" },
     { label: "Projects", href: "/projects" },
     { label: "Blogs", href: "/blogs" },
     ...(isAuthenticated && userProfile?.role === "admin" ? [{ label: "Dashboard", href: "/dashboard" }] : []),

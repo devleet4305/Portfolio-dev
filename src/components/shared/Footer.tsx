@@ -19,7 +19,7 @@ export function Footer() {
               {siteConfig.name}
             </h3>
             <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">
-              {siteConfig.title} focused on building responsive, high-performance web applications with modern tech stacks.
+              {siteConfig.bio}
             </p>
           </div>
 
@@ -35,6 +35,14 @@ export function Footer() {
                   className="text-muted-foreground hover:text-accent transition-colors duration-200"
                 >
                   Home
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/#about"
+                  className="text-muted-foreground hover:text-accent transition-colors duration-200"
+                >
+                  About
                 </Link>
               </li>
               <li>

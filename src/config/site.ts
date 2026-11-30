@@ -1,9 +1,9 @@
 export const siteConfig = {
   name: "Tahajib Munna",
   shortName: "Munna",
-  title: "Full-Stack Web Developer",
-  subtitle: "Building Modern Web Applications",
-  bio: "Full-Stack Web Developer specializing in building modern, responsive, and scalable web applications. Passionate about creating clean user interfaces and robust backend systems using React, Next.js, TypeScript, Node.js, and modern web technologies.",
+  title: "DevOps Engineer & Full-Stack Developer",
+  subtitle: "Automating delivery and building reliable applications",
+  bio: "DevOps engineering and full-stack development focused on reliable delivery, maintainable infrastructure, and modern applications.",
   location: "Bangladesh",
   email: "tahajibmunna@gmail.com",
   phone: "+880 1962-864801",
